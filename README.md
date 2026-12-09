@@ -116,6 +116,6 @@ The findings are observational and should not be interpreted as causal relations
 
 ## Academic Disclaimer
 
-This project was completed as part of MATH 1130 — Introduction to Data Science at York University.
+This project was completed as part of MATH 1130 — Intro to Data Science at York University.
 
 This is an academic project and is not affiliated with Major League Baseball or the Toronto Blue Jays.
